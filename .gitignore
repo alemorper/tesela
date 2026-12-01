@@ -1,0 +1,7 @@
+target/
+node_modules/
+ui/dist/
+*.log
+
+# Paquete para el Registro de la Propiedad Intelectual (generado)
+registro/

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "pokerstars_es",
+    "process": ["PokerStars.exe"],
+    "class": [],
+    "title_rules": [
+      { "regex": "(?i)lobby", "kind": "Lobby" },
+      { "regex": ".+", "kind": "Table" }
+    ],
+    "aspect": 1.333,
+    "min_size": { "w": 800, "h": 600 },
+    "blocked": false,
+    "verified": false
+  },
+  {
+    "id": "winamax",
+    "process": ["Winamax.exe"],
+    "class": [],
+    "title_rules": [
+      { "regex": "(?i)lobby", "kind": "Lobby" },
+      { "regex": ".+", "kind": "Table" }
+    ],
+    "aspect": 1.6,
+    "min_size": { "w": 780, "h": 500 },
+    "blocked": false,
+    "verified": false
+  },
+  {
+    "id": "888poker",
+    "process": ["888poker.exe"],
+    "class": [],
+    "title_rules": [
+      { "regex": "(?i)lobby", "kind": "Lobby" },
+      { "regex": ".+", "kind": "Table" }
+    ],
+    "aspect": 1.333,
+    "min_size": { "w": 800, "h": 600 },
+    "blocked": false,
+    "verified": false
+  },
+  {
+    "id": "ggpoker",
+    "process": ["GGnet.exe", "GGPoker.exe"],
+    "class": [],
+    "title_rules": [],
+    "aspect": 1.333,
+    "min_size": { "w": 800, "h": 600 },
+    "blocked": true,
+    "verified": false
+  }
+]

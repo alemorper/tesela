@@ -1,0 +1,30 @@
+Tesela
+Copyright (C) 2026 Alejandro Moreno Pérez
+
+Este programa es software libre: puedes redistribuirlo y/o modificarlo bajo los términos de la
+Licencia Pública General de GNU, versión 3 (GPL-3.0-only), publicada por la Free Software Foundation.
+
+Este programa se distribuye con la esperanza de que sea útil, pero SIN NINGUNA GARANTÍA; ni siquiera
+la garantía implícita de COMERCIABILIDAD o IDONEIDAD PARA UN PROPÓSITO PARTICULAR. Consulta los
+detalles en el texto completo de la licencia, en el fichero LICENSE.
+
+El titular conserva todos los derechos de autor sobre Tesela. La GPL-3.0 es una licencia de uso; no
+transfiere la titularidad. El titular puede ofrecer además licencias comerciales distintas de la GPL
+(doble licencia) a quien no quiera o no pueda cumplir la GPL.
+
+--------------------------------------------------------------------------------------------------
+
+Tesela
+Copyright (C) 2026 Alejandro Moreno Pérez
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU
+General Public License, version 3 only (GPL-3.0-only), as published by the Free Software Foundation.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the full
+license text in the LICENSE file.
+
+The copyright holder keeps all copyright in Tesela and may also offer commercial licences other
+than the GPL (dual licensing).
+
+Third-party components keep their own licences; see THIRD_PARTY_NOTICES.md.

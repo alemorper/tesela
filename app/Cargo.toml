@@ -1,0 +1,21 @@
+[package]
+name = "tesela-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+build = "build.rs"
+
+[dependencies]
+tesela-core = { path = "../crates/tesela-core" }
+serde.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+tesela-win32 = { path = "../crates/tesela-win32" }
+# Tray + IPC shell. Justification: only maintained cross-toolchain way to host the React UI
+# with a native tray (MIT/Apache-2.0, Tauri Programme). No network features are enabled.
+tauri = { version = "2", default-features = false, features = ["wry", "tray-icon", "compression"] }
+
+[target.'cfg(windows)'.build-dependencies]
+tauri-build = { version = "2", features = [] }
