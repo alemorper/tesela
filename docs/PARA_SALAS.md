@@ -52,6 +52,7 @@ figura en su release.
 | Release | https://github.com/alemorper/tesela/releases/tag/v0.1.0 |
 | SHA-256 de `tesela-app.exe` | `2E6EEC7AC5FC2065CFFC4304958C970136A1490D967F405D1F71303BE744BC8C` |
 | Archivo permanente | Zenodo, DOI [10.5281/zenodo.24722906](https://doi.org/10.5281/zenodo.24722906) |
+| Software Heritage | `swh:1:snp:9e66dd64bdb6f5e5803aaee8ab3e426f78e0bf68` (01/12/2026) |
 
 ## 5. Estado de validación con salas
 
