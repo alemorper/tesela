@@ -44,7 +44,16 @@ Para verificar el binario publicado: compila desde el código de la etiqueta de 
 en el `README.md`) y revisa el código de esa etiqueta. La huella SHA-256 de cada ejecutable publicado
 figura en su release.
 
-## 4. Estado de validación con salas
+## 4. Versión publicada para revisión
+
+| Dato | Valor |
+|---|---|
+| Versión | 0.1.0 (etiqueta git `v0.1.0`) |
+| Release | https://github.com/alemorper/tesela/releases/tag/v0.1.0 |
+| SHA-256 de `tesela-app.exe` | `2E6EEC7AC5FC2065CFFC4304958C970136A1490D967F405D1F71303BE744BC8C` |
+| Archivo permanente | Zenodo, DOI [10.5281/zenodo.24722906](https://doi.org/10.5281/zenodo.24722906) |
+
+## 5. Estado de validación con salas
 
 | Sala | Estado | Fecha | Notas |
 |---|---|---|---|
@@ -55,7 +64,7 @@ figura en su release.
 
 Mientras una sala no confirme por escrito que lo permite, este proyecto recomienda no usar Tesela en ella.
 
-## 5. Contacto
+## 6. Contacto
 
 Abre un *issue* en este repositorio o escribe al responsable indicado en su perfil de GitHub. Si una
 sala necesita un cambio para aprobar la herramienta (por ejemplo, quitar la lectura de Alt), se
