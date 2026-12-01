@@ -39,14 +39,18 @@ una guía en [`docs/PARA_SALAS.md`](docs/PARA_SALAS.md).
 
 ## Instalación
 
-Descarga `tesela-app.exe` desde [Releases](../../releases) y comprueba su huella:
+1. Descarga `Tesela-<versión>-windows-x64.zip` desde [Releases](../../releases).
+2. Comprueba su huella; debe coincidir con la publicada en la release:
 
-```powershell
-Get-FileHash .\tesela-app.exe -Algorithm SHA256
-```
+   ```powershell
+   Get-FileHash .\Tesela-0.1.0-windows-x64.zip -Algorithm SHA256
+   ```
 
-Debe coincidir con la publicada en la release. Windows puede mostrar un aviso de SmartScreen mientras el
-ejecutable no tenga firma ni reputación; si prefieres no fiarte del binario, compílalo tú.
+3. Descomprímelo donde quieras y abre `Tesela.exe`. Aparece en la bandeja del sistema, junto al reloj.
+
+El zip incluye la licencia (`LICENSE`, `COPYRIGHT`) y los avisos de terceros. Windows puede mostrar un
+aviso de SmartScreen mientras el ejecutable no tenga firma ni reputación: pulsa «Más información» →
+«Ejecutar de todas formas», o compílalo tú desde el código.
 
 ## Compilar desde el código
 
